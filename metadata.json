@@ -1,0 +1,6 @@
+{
+  "name": "APEX Studio",
+  "description": "Премиальная студия автодетейлинга в Москве: оклейка полиуретановой плёнкой, полировка, керамическая защита и химчистка салона с онлайн-калькулятором стоимости.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
